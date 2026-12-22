@@ -1,0 +1,14 @@
+{
+  "name": "temp-convert",
+  "title": "Temperature converter",
+  "description": "Converts a temperature between Celsius and Fahrenheit when you send /temp with a number and its unit.",
+  "version": "1.0.0",
+  "kurooto": ">=0.12.0",
+  "license": "Apache-2.0",
+  "features": ["temp_convert"],
+  "commands": [{"name": "temp", "what": "convert a temperature between Celsius and Fahrenheit"}],
+  "jobs": [],
+  "tools": [],
+  "hosts": [],
+  "programs": []
+}
